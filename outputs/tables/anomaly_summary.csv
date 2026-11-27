@@ -1,0 +1,3 @@
+iso_anomaly,n,dist_median_km,dur_median_min,speed_median_kmh,share_snow_day
+False,1567439,1.445,8.0,11.582,0.096
+True,15836,0.595,57.867,0.741,0.067

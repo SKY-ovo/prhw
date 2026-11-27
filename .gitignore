@@ -1,0 +1,11 @@
+# 原始骑行数据约 2.2 GB（部分文件超过 GitHub 单文件 100 MB 上限），从 Divvy 官网下载，不进仓库
+data/drive/*.csv
+# 脚本生成的中间文件
+data/processed/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
