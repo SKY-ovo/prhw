@@ -85,6 +85,6 @@ NOAA GHCN-Daily，站点 USW00094846（芝加哥 O'Hare 国际机场），逐日
 
 - [x] 代码：数据清洗、统计分析、可视化、聚类、异常检测、相关性分析（`src/`、`notebooks/analysis.ipynb`）
 - [x] 验证实验：固定效应回归 + 按天置换检验 + 分层匹配，含稳健性与安慰剂检验（`src/experiment.py`）
-- [x] PPT：12 页幻灯片，两张关键图为分层匹配后的距离差和稳健性检验（在 Claude 幻灯片中编辑，可导出 .pptx / PDF）
+- [x] PPT：14 页学术风格幻灯片，两张关键图为分层匹配后的距离差和稳健性检验（在 Claude 幻灯片中编辑，可导出 .pptx / PDF）
 - [x] 完整报告：[docs/报告.md](docs/报告.md)
 - [ ] AI 使用说明：[docs/AI使用说明.md](docs/AI使用说明.md)（初稿已写，标【待本人填写/确认】的地方需要本人补充）
